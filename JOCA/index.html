@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="JOCA accompagne les organisations dans leurs projets numériques, informatiques et commerciaux.">
+  <title>JOCA : Digital & Technology Solutions</title>
+<link rel="icon" href="assets/images/favicon.png" type="image/png">
+<meta name="theme-color" content="#080d18">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="JOCA, accueil"><img class="brand-logo" src="assets/images/logo-mark.png" alt="" width="74" height="40"><span>JOCA<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#accueil" data-i18n="nav_home">Accueil</a>
+      <a href="#apropos" data-i18n="nav_about">À propos</a>
+      <a href="#services" data-i18n="nav_services">Services</a>
+      <a href="#equipe" data-i18n="nav_team">Équipe</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+    <label class="language-picker">
+      <span class="sr-only">Langue</span>
+      <select id="language-select" aria-label="Choisir la langue">
+        <option value="fr">FR</option><option value="en">EN</option><option value="rn">RN</option>
+      </select>
+    </label>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="hero_eyebrow">Votre partenaire numérique</p>
+        <h1 data-i18n="hero_title">La technologie au service de vos ambitions.</h1>
+        <p class="hero-text" data-i18n="hero_text">JOCA accompagne les particuliers et les organisations avec des solutions numériques, informatiques et commerciales adaptées à leurs besoins.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#services" data-i18n="hero_cta">Découvrir nos services</a>
+          <a class="button button-ghost" href="#contact" data-i18n="contact_cta">Parlons de votre projet</a>
+        </div>
+      </div>
+      
+    <figure class="slot hero-visual"><img src="assets/images/hero.jpg" alt="Photo de présentation de JOCA" width="800" height="600"><figcaption class="slot-note">Photo à ajouter<code>assets/images/hero.jpg</code><small>Formats : JPG, PNG ou WEBP. Les photos HEIC ne s'affichent pas.</small></figcaption></figure>
+    </section>
+
+    
+
+    <section class="section about-section" id="apropos">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="about_eyebrow">Qui sommes-nous ?</p>
+        <h2 data-i18n="about_title">Un partenaire engagé à vos côtés.</h2>
+      </div>
+      <div class="about-content">
+        <p data-i18n="about_text">JOCA est une structure en développement qui propose des services dans les domaines du numérique, de l'informatique et de l'accompagnement commercial. Notre ambition est de construire des solutions utiles, fiables et adaptées à chaque besoin.</p>
+        <div class="value-card"><span>01</span><div><h3 data-i18n="value_1_title">Fiabilité</h3><p data-i18n="value_1_text">Des échanges clairs et un travail réalisé avec sérieux.</p></div></div>
+        <div class="value-card"><span>02</span><div><h3 data-i18n="value_2_title">Adaptabilité</h3><p data-i18n="value_2_text">Des solutions pensées selon votre contexte et vos objectifs.</p></div></div>
+        <div class="value-card"><span>03</span><div><h3 data-i18n="value_3_title">Collaboration</h3><p data-i18n="value_3_text">Une équipe appelée à grandir avec des collaborateurs et partenaires.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="section-heading section-heading-row">
+        <div><p class="eyebrow" data-i18n="services_eyebrow">Ce que nous faisons</p><h2 data-i18n="services_title">Des services pour vos projets.</h2></div>
+        <p class="section-intro" data-i18n="services_intro">Un ensemble de compétences complémentaires pour répondre à vos besoins professionnels.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card"><span class="service-number">01</span><div class="service-icon" aria-hidden="true"></div><h3 data-i18n="service_web">Développement web</h3><p data-i18n="service_web_text">Sites vitrines, plateformes professionnelles et applications web.</p></article>
+        <article class="service-card"><span class="service-number">02</span><div class="service-icon" aria-hidden="true"></div><h3 data-i18n="service_network">Réseaux informatiques</h3><p data-i18n="service_network_text">Installation, configuration et maintenance de réseaux.</p></article>
+        <article class="service-card"><span class="service-number">03</span><div class="service-icon" aria-hidden="true"></div><h3 data-i18n="service_cctv">Vidéosurveillance</h3><p data-i18n="service_cctv_text">Installation et configuration de systèmes de caméras.</p></article>
+        <article class="service-card"><span class="service-number">04</span><div class="service-icon" aria-hidden="true"></div><h3 data-i18n="service_video">Montage vidéo</h3><p data-i18n="service_video_text">Montage de vidéos promotionnelles et de contenus numériques.</p></article>
+        <article class="service-card"><span class="service-number">05</span><div class="service-icon" aria-hidden="true"></div><h3 data-i18n="service_marketing">Marketing digital</h3><p data-i18n="service_marketing_text">Communication et promotion de votre activité en ligne.</p></article>
+        <article class="service-card"><span class="service-number">06</span><div class="service-icon" aria-hidden="true"></div><h3 data-i18n="service_closing">Prospection commerciale</h3><p data-i18n="service_closing_text">Qualification des prospects et accompagnement à la conversion.</p></article>
+        <article class="service-card"><span class="service-number">07</span><div class="service-icon" aria-hidden="true"></div><h3 data-i18n="service_support">Assistance informatique</h3><p data-i18n="service_support_text">Assistance, dépannage et maintenance informatique.</p></article>
+        <article class="service-card"><span class="service-number">08</span><div class="service-icon" aria-hidden="true"></div><h3 data-i18n="service_training">Formation numérique</h3><p data-i18n="service_training_text">Initiation à l'informatique et accompagnement aux outils numériques.</p></article>
+        <article class="service-card"><span class="service-number">09</span><div class="service-icon" aria-hidden="true"></div><h3 data-i18n="service_advice">Conseil numérique</h3><p data-i18n="service_advice_text">Conseils et accompagnement dans vos projets technologiques.</p></article>
+      </div>
+    </section>
+
+    <section class="team-section" id="equipe">
+      <div class="team-inner">
+        <div><p class="eyebrow" data-i18n="team_eyebrow">Une structure ouverte</p><h2 data-i18n="team_title">Des compétences qui se construisent ensemble.</h2></div>
+        <p data-i18n="team_text">JOCA s'appuie sur son équipe fondatrice et pourra faire appel à des collaborateurs ou prestataires spécialisés selon la nature des projets.</p>
+        <a class="text-link" href="#contact" data-i18n="team_cta">Collaborer avec JOCA ↗</a>
+      </div>
+    <div class="team-gallery"><figure class="slot"><img src="assets/images/team/membre-1.jpg" alt="Membre de l'équipe JOCA" width="600" height="750" loading="lazy" decoding="async"><figcaption class="slot-note">Photo à ajouter<code>assets/images/team/membre-1.jpg</code><small>Formats : JPG, PNG ou WEBP. Les photos HEIC ne s'affichent pas.</small></figcaption></figure><figure class="slot"><img src="assets/images/team/membre-2.jpg" alt="Membre de l'équipe JOCA" width="600" height="750" loading="lazy" decoding="async"><figcaption class="slot-note">Photo à ajouter<code>assets/images/team/membre-2.jpg</code><small>Formats : JPG, PNG ou WEBP. Les photos HEIC ne s'affichent pas.</small></figcaption></figure><figure class="slot"><img src="assets/images/team/membre-3.jpg" alt="Membre de l'équipe JOCA" width="600" height="750" loading="lazy" decoding="async"><figcaption class="slot-note">Photo à ajouter<code>assets/images/team/membre-3.jpg</code><small>Formats : JPG, PNG ou WEBP. Les photos HEIC ne s'affichent pas.</small></figcaption></figure></div>
+    </section>
+
+    <section class="section contact-section legal" id="contact">
+      <div class="contact-copy"><p class="eyebrow" data-i18n="contact_eyebrow">Entrons en contact</p><h2 data-i18n="contact_title">Parlons de votre prochain projet.</h2><p data-i18n="contact_text">Présentez-nous votre besoin. Nous pourrons échanger sur les possibilités et les prochaines étapes.</p>
+        <dl class="contact-list"><dt data-i18n="c_email">E-mail</dt><dd><a class="mail"></a></dd><dt>WhatsApp</dt><dd><a class="wa" data-n="0"></a></dd><dd><a class="wa" data-n="1"></a></dd><dt data-i18n="c_city">Ville</dt><dd>Bujumbura</dd></dl></div>
+      <div class="contact-panel"><form id="cf"><label for="cn" data-i18n="f_name">Votre nom</label><input id="cn" name="nom" required autocomplete="name"><label for="cc" data-i18n="f_contact">E-mail ou téléphone</label><input id="cc" name="contact" required><label for="cm" data-i18n="f_msg">Votre besoin</label><textarea id="cm" name="msg" rows="5" required></textarea>
+<div class="form-actions"><button class="button" type="button" data-via="mail" data-i18n="f_mail">Envoyer par e-mail</button><button class="button" type="button" data-via="wa" data-i18n="f_wa">Envoyer par WhatsApp</button></div><p id="cs" role="status" aria-live="polite"></p></form></div>
+    </section>
+  
+<section class="legal section" id="confidentialite" lang="fr"><h2>Politique de confidentialité</h2><p class="note">Texte provisoire, à faire relire par un juriste avant la publication.</p>
+<h3>Responsable</h3><p>JOCA, à Bujumbura, est responsable des données décrites ici. Contact : <a class="mail"></a>.</p>
+<h3>Données collectées</h3><p>Seulement ce que vous écrivez dans le formulaire : nom, e-mail ou téléphone et message. Le formulaire ouvre votre application e-mail ou WhatsApp, ce site ne les enregistre pas. Si vous choisissez WhatsApp, votre message est ensuite traité par WhatsApp selon ses propres conditions.</p>
+<h3>Utilisation et conservation</h3><p>Nous les utilisons pour répondre à votre demande, puis nous les supprimons quand elles ne sont plus utiles. Nous ne les vendons pas.</p>
+<h3>Services tiers</h3><p>Le site n'utilise ni police, ni script, ni outil de suivi hébergé chez un tiers.</p>
+<h3>Vos droits</h3><p>Vous pouvez demander l'accès à vos données, leur correction ou leur suppression en écrivant à <a class="mail"></a>.</p><p><a href="#accueil">Retour à l'accueil</a></p></section>
+<section class="legal section" id="conditions" lang="fr"><h2>Conditions d'utilisation</h2><p class="note">Texte provisoire, à faire relire par un juriste avant la publication.</p>
+<h3>Objet</h3><p>Ce site présente les services de JOCA et permet de nous contacter.</p>
+<h3>Services</h3><p>Les services décrits sont donnés à titre d'information. Une prestation commence après votre accord écrit sur un devis.</p>
+<h3>Prix, délais et paiement</h3><p>Ils figurent dans le devis, avant tout engagement.</p>
+<h3>Propriété</h3><p>Les livrables vous sont cédés après paiement complet. Les contenus que vous nous fournissez restent à vous.</p>
+<h3>Responsabilité et litiges</h3><p>Nous répondons de la conformité des livrables au devis. En cas de désaccord, nous cherchons d'abord une solution amiable.</p><p><a href="#accueil">Retour à l'accueil</a></p></section>
+<section class="legal section" id="cookies" lang="fr"><h2>Politique de cookies</h2><p class="note">Texte provisoire, à faire relire par un juriste avant la publication.</p>
+<h3>Ce que le site utilise</h3><p>Aucun cookie de suivi ni de publicité. Le navigateur garde seulement votre langue et votre choix sur les cookies.</p>
+<h3>Mesure d'audience</h3><p>Si nous en ajoutons une, elle ne sera activée qu'avec votre accord.</p>
+<h3>Votre choix</h3><p id="cstate"></p><p><button class="button button-ghost" id="c-chg" type="button" style="cursor:pointer;background:none;color:#e0e7f1">Modifier mon choix</button></p><p><a href="#accueil">Retour à l'accueil</a></p></section>
+<section class="legal section" id="remboursement" lang="fr"><h2>Politique de remboursement</h2><p class="note">Texte provisoire, à faire relire par un juriste avant la publication.</p>
+<h3>Avant le début des travaux</h3><p>Vous pouvez annuler. L'acompte versé vous est remboursé en totalité.</p>
+<h3>Après le début des travaux</h3><p>Le travail déjà réalisé est facturé. Le reste de l'acompte vous est remboursé.</p>
+<h3>Livrable non conforme au devis</h3><p>Nous le corrigeons sans frais. Si le désaccord persiste, nous remboursons la part non livrée.</p>
+<h3>Comment demander</h3><p>Écrivez à <a class="mail"></a> en précisant votre devis. Nous répondons par écrit. Le devis indique les montants et les délais de remboursement.</p><p><a href="#accueil">Retour à l'accueil</a></p></section>
+</main>
+
+  <footer class="footer"><a class="brand" href="#accueil" aria-label="JOCA Technologie, accueil"><img class="footer-logo" src="assets/images/logo.png" alt="JOCA Technologie : Innover, Connecter, Grandir" width="131" height="84"></a><p data-i18n="footer_text">Digital & Technology Solutions</p><nav class="legal-links" aria-label="Informations légales"><a href="#confidentialite" data-i18n="l_priv">Confidentialité</a><a href="#conditions" data-i18n="l_terms">Conditions d'utilisation</a><a href="#cookies" data-i18n="l_cookies">Cookies</a><a href="#remboursement" data-i18n="l_refund">Remboursement</a></nav><address class="footer-contact">Bujumbura · <a class="mail"></a></address><span>© <span id="year"></span> JOCA. <span data-i18n="rights">Tous droits réservés.</span></span></footer>
+<section id="bn" aria-label="Cookies"><p data-i18n="b_text">Ce site n'utilise aucun cookie de suivi. Une mesure d'audience, si elle est ajoutée, ne s'activera qu'avec votre accord.</p><div class="bn-row"><button id="c-ok" type="button" data-i18n="b_ok">Accepter</button><button id="c-no" type="button" data-i18n="b_no">Refuser</button><a href="#cookies" data-i18n="l_cookies">Cookies</a></div></section>
+<script src="assets/js/translations.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
